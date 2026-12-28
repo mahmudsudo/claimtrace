@@ -1,0 +1,12 @@
+{
+  "case_id": "northstar-facilities-2026-04",
+  "currency": "GBP",
+  "evidence": [
+    {"id":"CON-001","kind":"contract","description":"Facilities maintenance agreement; monthly fee £8,000; approved variations billed separately","source":"contracts/maintenance-agreement.pdf","date":"2026-01-10","metadata":{"project_id":"NORTHSTAR"}},
+    {"id":"INV-1042","kind":"invoice","description":"April maintenance services","source":"finance/invoices/INV-1042.pdf","date":"2026-05-01","amount":"8000.00","metadata":{"project_id":"NORTHSTAR"}},
+    {"id":"PAY-771","kind":"payment","description":"Customer remittance against INV-1042","source":"bank/remittance-771.csv","date":"2026-05-14","amount":"6500.00","metadata":{"invoice_id":"INV-1042"}},
+    {"id":"CHG-019","kind":"approved_change","description":"Additional emergency callout coverage approved by customer","source":"email/approval-019.eml","date":"2026-04-18","amount":"2400.00","metadata":{"project_id":"NORTHSTAR"}},
+    {"id":"ACC-019","kind":"delivery_acceptance","description":"Customer confirms additional callout coverage was delivered and accepted","source":"email/acceptance-019.eml","date":"2026-04-30","metadata":{"change_id":"CHG-019","accepted":true}},
+    {"id":"DED-055","kind":"deduction","description":"Service-level deduction applied to April remittance","source":"finance/remittance-advice-771.pdf","date":"2026-05-14","amount":"500.00","metadata":{"invoice_id":"INV-1042"}}
+  ]
+}
